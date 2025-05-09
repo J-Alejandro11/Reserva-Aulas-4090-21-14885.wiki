@@ -1,5 +1,3 @@
-<img src="./img/Diagrama de caso de Uso - Alumno-Alumno.drawio.png" alt="Diagrama ER" width="400"/>
-
 # 1. Diagrama Entidad-Relación (DER)
 ## Este diagrama representa la estructura de base de datos del sistema de reservas de aulas.
 
