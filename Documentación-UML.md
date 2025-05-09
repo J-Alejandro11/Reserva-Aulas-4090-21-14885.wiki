@@ -1,5 +1,3 @@
-![diagrama 1](https://github.com/J-Alejandro11/Reserva-Aulas-4090-21-14885/blob/main/img/img2.png)
-
 # 1. Diagrama Entidad-Relación (DER)
 ## Este diagrama representa la estructura de base de datos del sistema de reservas de aulas.
 
@@ -19,6 +17,7 @@
 
 ### Una Aula puede estar asociada a muchas Reservas.
 
+![diagrama 1](https://github.com/J-Alejandro11/Reserva-Aulas-4090-21-14885/blob/main/img/img2.png)
 
 # 2. Diagrama de Casos de Uso
 ## Este diagrama describe las funcionalidades principales del sistema desde el punto de vista de los usuarios (actores).
@@ -56,3 +55,4 @@
 
 ### <<extend>>: una funcionalidad puede extender otra (ej., consultar reservas puede implicar cancelar).
 
+![diagrama 2](https://github.com/J-Alejandro11/Reserva-Aulas-4090-21-14885/blob/main/img/img1.png)
