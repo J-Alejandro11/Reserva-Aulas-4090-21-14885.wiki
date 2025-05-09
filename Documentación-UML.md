@@ -1,4 +1,4 @@
-[diagrama 1] (https://github.com/J-Alejandro11/Reserva-Aulas-4090-21-14885/blob/main/img/img2.png)
+![diagrama 1](https://github.com/J-Alejandro11/Reserva-Aulas-4090-21-14885/blob/main/img/img2.png)
 
 # 1. Diagrama Entidad-Relación (DER)
 ## Este diagrama representa la estructura de base de datos del sistema de reservas de aulas.
